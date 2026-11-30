@@ -1,0 +1,847 @@
+{
+ "units": "Unreal centimetres; Blender (x,y,z) m -> Unreal (100x,-100y,100z)",
+ "crank_throw_cm": 4.0,
+ "rod_length_cm": 14.000000000000002,
+ "cylinders_x_cm": [
+  -13.5,
+  -4.5,
+  4.5,
+  13.5
+ ],
+ "cyl_phase_deg": [
+  0.0,
+  180.0,
+  180.0,
+  0.0
+ ],
+ "pin_rest_z_cm": [
+  18.000000000000004,
+  10.0,
+  10.0,
+  18.000000000000004
+ ],
+ "combustion_light_ue": [
+  [
+   -13.5,
+   0,
+   22.1
+  ],
+  [
+   -4.5,
+   0,
+   22.1
+  ],
+  [
+   4.5,
+   0,
+   22.1
+  ],
+  [
+   13.5,
+   0,
+   22.1
+  ]
+ ],
+ "floor_z_ue": -75.0,
+ "title_ue": [
+  190.0,
+  -20.0,
+  -63.5
+ ],
+ "parts": {
+  "SM_Engine_Block": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    -0.675,
+    -0.7,
+    7.5
+   ],
+   "bounds_size_ue": [
+    39.35,
+    21.0,
+    28.0
+   ],
+   "materials": [
+    "M_CastIron",
+    "M_BoreLiner",
+    "M_Bearing",
+    "M_SectionRed"
+   ],
+   "tris": 4697,
+   "set": "engine"
+  },
+  "SM_Cylinder_Head": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    0.0,
+    -0.0,
+    26.0
+   ],
+   "bounds_size_ue": [
+    38.2,
+    20.2,
+    9.0
+   ],
+   "materials": [
+    "M_AluCast",
+    "M_SteelForged",
+    "M_SectionRed"
+   ],
+   "tris": 3342,
+   "set": "engine"
+  },
+  "SM_Cam_Cover": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    0.0,
+    -0.0,
+    33.25
+   ],
+   "bounds_size_ue": [
+    37.0,
+    17.6,
+    5.5
+   ],
+   "materials": [
+    "M_RedPaint",
+    "M_BlackPlastic",
+    "M_AluPolished",
+    "M_SteelForged"
+   ],
+   "tris": 3316,
+   "set": "engine"
+  },
+  "SM_Coil_Packs": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    0.0,
+    -0.6,
+    36.275
+   ],
+   "bounds_size_ue": [
+    30.4,
+    5.4,
+    7.55
+   ],
+   "materials": [
+    "M_BlackPlastic",
+    "M_RedPaint"
+   ],
+   "tris": 2448,
+   "set": "engine"
+  },
+  "SM_Piston_1": {
+   "role": "piston",
+   "origin_ue": [
+    -13.5,
+    -0.0,
+    18.0
+   ],
+   "rot_axis_point_ue": [
+    -13.5,
+    0,
+    18.0
+   ],
+   "bounds_center_ue": [
+    -13.5,
+    -0.0,
+    18.36
+   ],
+   "bounds_size_ue": [
+    7.9,
+    7.9,
+    5.72
+   ],
+   "materials": [
+    "M_PistonAlu",
+    "M_RingSteel",
+    "M_SteelPolished"
+   ],
+   "tris": 4088,
+   "set": "engine"
+  },
+  "SM_Piston_2": {
+   "role": "piston",
+   "origin_ue": [
+    -4.5,
+    -0.0,
+    10.0
+   ],
+   "rot_axis_point_ue": [
+    -4.5,
+    0,
+    10.0
+   ],
+   "bounds_center_ue": [
+    -4.5,
+    -0.0,
+    10.36
+   ],
+   "bounds_size_ue": [
+    7.9,
+    7.9,
+    5.72
+   ],
+   "materials": [
+    "M_PistonAlu",
+    "M_RingSteel",
+    "M_SteelPolished"
+   ],
+   "tris": 4088,
+   "set": "engine"
+  },
+  "SM_Piston_3": {
+   "role": "piston",
+   "origin_ue": [
+    4.5,
+    -0.0,
+    10.0
+   ],
+   "rot_axis_point_ue": [
+    4.5,
+    0,
+    10.0
+   ],
+   "bounds_center_ue": [
+    4.5,
+    -0.0,
+    10.36
+   ],
+   "bounds_size_ue": [
+    7.9,
+    7.9,
+    5.72
+   ],
+   "materials": [
+    "M_PistonAlu",
+    "M_RingSteel",
+    "M_SteelPolished"
+   ],
+   "tris": 4088,
+   "set": "engine"
+  },
+  "SM_Piston_4": {
+   "role": "piston",
+   "origin_ue": [
+    13.5,
+    -0.0,
+    18.0
+   ],
+   "rot_axis_point_ue": [
+    13.5,
+    0,
+    18.0
+   ],
+   "bounds_center_ue": [
+    13.5,
+    -0.0,
+    18.36
+   ],
+   "bounds_size_ue": [
+    7.9,
+    7.9,
+    5.72
+   ],
+   "materials": [
+    "M_PistonAlu",
+    "M_RingSteel",
+    "M_SteelPolished"
+   ],
+   "tris": 4088,
+   "set": "engine"
+  },
+  "SM_ConRod_1": {
+   "role": "rod",
+   "origin_ue": [
+    -13.5,
+    -0.0,
+    18.0
+   ],
+   "rot_axis_point_ue": [
+    -13.5,
+    0,
+    18.0
+   ],
+   "bounds_center_ue": [
+    -13.5,
+    -0.0,
+    9.875
+   ],
+   "bounds_size_ue": [
+    2.1,
+    6.2446,
+    18.95
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_Bearing",
+    "M_SteelPolished"
+   ],
+   "tris": 4233,
+   "set": "engine"
+  },
+  "SM_ConRod_2": {
+   "role": "rod",
+   "origin_ue": [
+    -4.5,
+    -0.0,
+    10.0
+   ],
+   "rot_axis_point_ue": [
+    -4.5,
+    0,
+    10.0
+   ],
+   "bounds_center_ue": [
+    -4.5,
+    -0.0,
+    1.875
+   ],
+   "bounds_size_ue": [
+    2.1,
+    6.2446,
+    18.95
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_Bearing",
+    "M_SteelPolished"
+   ],
+   "tris": 4233,
+   "set": "engine"
+  },
+  "SM_ConRod_3": {
+   "role": "rod",
+   "origin_ue": [
+    4.5,
+    -0.0,
+    10.0
+   ],
+   "rot_axis_point_ue": [
+    4.5,
+    0,
+    10.0
+   ],
+   "bounds_center_ue": [
+    4.5,
+    -0.0,
+    1.875
+   ],
+   "bounds_size_ue": [
+    2.1,
+    6.2446,
+    18.95
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_Bearing",
+    "M_SteelPolished"
+   ],
+   "tris": 4233,
+   "set": "engine"
+  },
+  "SM_ConRod_4": {
+   "role": "rod",
+   "origin_ue": [
+    13.5,
+    -0.0,
+    18.0
+   ],
+   "rot_axis_point_ue": [
+    13.5,
+    0,
+    18.0
+   ],
+   "bounds_center_ue": [
+    13.5,
+    -0.0,
+    9.875
+   ],
+   "bounds_size_ue": [
+    2.1,
+    6.2446,
+    18.95
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_Bearing",
+    "M_SteelPolished"
+   ],
+   "tris": 4233,
+   "set": "engine"
+  },
+  "SM_Crankshaft": {
+   "role": "crank",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    -2.775,
+    -0.0,
+    0.0
+   ],
+   "bounds_size_ue": [
+    48.05,
+    11.6801,
+    13.8
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_SteelPolished"
+   ],
+   "tris": 10208,
+   "set": "engine"
+  },
+  "SM_Flywheel": {
+   "role": "crank",
+   "origin_ue": [
+    22.2,
+    -0.0,
+    0.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    22.725,
+    -0.0,
+    0.0
+   ],
+   "bounds_size_ue": [
+    2.95,
+    27.5542,
+    27.5598
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_SteelPolished"
+   ],
+   "tris": 28664,
+   "set": "engine"
+  },
+  "SM_Crank_Pulley": {
+   "role": "crank",
+   "origin_ue": [
+    -21.5,
+    -0.0,
+    0.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    -23.325,
+    -0.0,
+    0.0
+   ],
+   "bounds_size_ue": [
+    6.15,
+    12.7983,
+    12.7983
+   ],
+   "materials": [
+    "M_SteelPolished",
+    "M_SteelForged",
+    "M_Rubber"
+   ],
+   "tris": 18200,
+   "set": "engine"
+  },
+  "SM_Camshaft_In": {
+   "role": "cam",
+   "origin_ue": [
+    0.0,
+    5.0,
+    29.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    5.0,
+    29.0
+   ],
+   "bounds_center_ue": [
+    -0.85,
+    5.0,
+    29.0
+   ],
+   "bounds_size_ue": [
+    39.3,
+    4.1365,
+    4.1365
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_SteelPolished"
+   ],
+   "tris": 9664,
+   "set": "engine"
+  },
+  "SM_CamPulley_In": {
+   "role": "cam",
+   "origin_ue": [
+    -21.5,
+    5.0,
+    29.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    5.0,
+    29.0
+   ],
+   "bounds_center_ue": [
+    -21.875,
+    5.0,
+    29.0
+   ],
+   "bounds_size_ue": [
+    2.85,
+    10.2,
+    10.2
+   ],
+   "materials": [
+    "M_Gold",
+    "M_SteelPolished"
+   ],
+   "tris": 12476,
+   "set": "engine"
+  },
+  "SM_Camshaft_Ex": {
+   "role": "cam",
+   "origin_ue": [
+    0.0,
+    -5.0,
+    29.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    -5.0,
+    29.0
+   ],
+   "bounds_center_ue": [
+    -0.85,
+    -5.0,
+    29.0
+   ],
+   "bounds_size_ue": [
+    39.3,
+    4.1365,
+    4.1365
+   ],
+   "materials": [
+    "M_SteelForged",
+    "M_SteelPolished"
+   ],
+   "tris": 9664,
+   "set": "engine"
+  },
+  "SM_CamPulley_Ex": {
+   "role": "cam",
+   "origin_ue": [
+    -21.5,
+    -5.0,
+    29.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    -5.0,
+    29.0
+   ],
+   "bounds_center_ue": [
+    -21.875,
+    -5.0,
+    29.0
+   ],
+   "bounds_size_ue": [
+    2.85,
+    10.2,
+    10.2
+   ],
+   "materials": [
+    "M_Gold",
+    "M_SteelPolished"
+   ],
+   "tris": 12476,
+   "set": "engine"
+  },
+  "SM_Timing_Belt": {
+   "role": "static",
+   "origin_ue": [
+    -21.5,
+    -0.0,
+    12.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    -21.5,
+    -0.0,
+    15.655
+   ],
+   "bounds_size_ue": [
+    1.98,
+    20.56,
+    37.25
+   ],
+   "materials": [
+    "M_Rubber"
+   ],
+   "tris": 1312,
+   "set": "engine"
+  },
+  "SM_Tensioner": {
+   "role": "idler",
+   "origin_ue": [
+    -21.5,
+    7.0,
+    13.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    7.0,
+    13.0
+   ],
+   "bounds_center_ue": [
+    -21.7,
+    7.0,
+    13.0
+   ],
+   "bounds_size_ue": [
+    3.2,
+    4.1,
+    4.1
+   ],
+   "materials": [
+    "M_SteelPolished",
+    "M_BlackPlastic"
+   ],
+   "tris": 984,
+   "set": "engine"
+  },
+  "SM_Intake_Manifold": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    15.0,
+    31.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    -2.5,
+    14.8582,
+    31.55
+   ],
+   "bounds_size_ue": [
+    39.4,
+    10.2836,
+    12.7
+   ],
+   "materials": [
+    "M_AluCast",
+    "M_AluPolished"
+   ],
+   "tris": 12940,
+   "set": "engine"
+  },
+  "SM_Exhaust_Manifold": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -15.0,
+    10.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    6.1635,
+    -14.7758,
+    6.0371
+   ],
+   "bounds_size_ue": [
+    46.327,
+    10.4484,
+    44.3258
+   ],
+   "materials": [
+    "M_HeatSteel"
+   ],
+   "tris": 10404,
+   "set": "engine"
+  },
+  "SM_Oil_Pan": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    -12.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    0.0,
+    -0.0,
+    -12.2
+   ],
+   "bounds_size_ue": [
+    36.0,
+    19.0,
+    11.4
+   ],
+   "materials": [
+    "M_AluCast",
+    "M_Oil",
+    "M_SteelPolished",
+    "M_SectionRed"
+   ],
+   "tris": 1412,
+   "set": "engine"
+  },
+  "SM_Studio_Floor": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    -75.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    0.0,
+    -0.0,
+    -75.0
+   ],
+   "bounds_size_ue": [
+    1200.0,
+    1200.0,
+    0.0
+   ],
+   "materials": [
+    "M_FloorDark"
+   ],
+   "tris": 1664,
+   "set": "studio"
+  },
+  "SM_Display_Ring": {
+   "role": "static",
+   "origin_ue": [
+    0.0,
+    -0.0,
+    -75.0
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    0.0,
+    -0.0,
+    -74.6
+   ],
+   "bounds_size_ue": [
+    101.1,
+    101.1,
+    1.0462
+   ],
+   "materials": [
+    "M_RingGlow"
+   ],
+   "tris": 3200,
+   "set": "studio"
+  },
+  "SM_Title": {
+   "role": "static",
+   "origin_ue": [
+    190.0,
+    -20.0,
+    -63.5
+   ],
+   "rot_axis_point_ue": [
+    0,
+    0,
+    0
+   ],
+   "bounds_center_ue": [
+    190.0077,
+    -19.9871,
+    -56.1794
+   ],
+   "bounds_size_ue": [
+    71.9545,
+    115.0272,
+    33.2256
+   ],
+   "materials": [
+    "M_TitleWhite"
+   ],
+   "tris": 2508,
+   "set": "studio"
+  }
+ }
+}
